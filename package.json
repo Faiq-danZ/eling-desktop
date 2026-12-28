@@ -1,0 +1,49 @@
+{
+  "name": "eling",
+  "productName": "ELING",
+  "version": "1.0.0",
+  "description": "Efficient Local Intelligent Notification Guide",
+  "author": "Ahmad Faiq Zidane",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder --win portable --x64",
+    "test": "node --test test.cjs"
+  },
+  "devDependencies": {
+    "@fontsource-variable/jetbrains-mono": "^6.0.1",
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.1",
+    "@resvg/resvg-js": "^2.6.2",
+    "css-tree": "^3.2.1",
+    "electron": "42.11.18",
+    "electron-builder": "26.18.0",
+    "html-validate": "^11.30.0",
+    "lucide": "^1.96.0",
+    "playwright-core": "1.66.1",
+    "prettier": "^3.10.3"
+  },
+  "build": {
+    "appId": "com.ahmadfaiqzidane.eling",
+    "productName": "ELING",
+    "files": [
+      "main.js",
+      "store.js",
+      "preload.js",
+      "renderer/**",
+      "assets/**"
+    ],
+    "win": {
+      "icon": "assets/icon.ico",
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "artifactName": "ELING.exe"
+    }
+  }
+}

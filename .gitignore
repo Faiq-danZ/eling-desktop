@@ -1,0 +1,9 @@
+node_modules/
+dist/
+APLIKASI JADI/
+previews/*
+!previews/dark-home.png
+!previews/light-home.png
+eling-data.json*
+.env
+.env.*
